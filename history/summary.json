@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.armyignited.army.mil.ico",
     "slug": "ai-for-students",
     "status": "up",
-    "uptime": "69.51%",
+    "uptime": "69.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -56,13 +56,13 @@
     "url": "https://aiportal.army.mil/aiportal/Account/ConsentToMonitor",
     "icon": "https://icons.duckduckgo.com/ip3/aiportal.army.mil.ico",
     "slug": "ai-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.20%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.96%",
     "uptimeYear": "97.57%",
-    "time": 2214,
+    "time": 2217,
     "timeDay": 1761,
     "timeWeek": 2125,
     "timeMonth": 3034,
@@ -128,7 +128,8 @@
       "2026-10-25": 832,
       "2026-10-24": 468,
       "2026-12-22": 366,
-      "2026-12-21": 965
+      "2026-12-21": 965,
+      "2026-12-31": 0
     }
   }
 ]
